@@ -1,0 +1,330 @@
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: BaiJamjuree400;
+}
+body{
+    background-image: url(assets/images/bg-header-desktop.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+
+@font-face {
+    font-family: BaiJamjuree400;
+    src: url(assets/fonts/BaiJamjuree-Regular.ttf);
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: BaiJamjuree600;
+    src: url(assets/fonts/BaiJamjuree-SemiBold.ttf);
+    font-weight: 600;
+    font-style: normal;
+}
+
+.head{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 150px;
+}
+.logo{
+    width: 100px;
+    padding-bottom: 60px;
+}
+h1{
+    font-size: 40px;
+    color: hsl(210, 10%, 33%);
+    padding-bottom: 20px;
+}
+h2{
+    font-size: 28px;
+    color: hsl(210, 10%, 33%);
+    
+}
+h3{
+    color: hsl(210, 10%, 33%);
+    padding-top: 20px;
+}
+
+.h3m{
+    padding-top: 60px;
+}
+
+.image-devices{
+    padding-top: 100px;
+    max-width: 100%;
+    height: auto;
+
+}
+.h1-detail{
+    text-align: center;
+    color: hsl(201, 11%, 66%);
+    font-size: 16px;
+    max-width: 550px;
+    
+}
+.h2-detail{
+    text-align: center;
+    color: hsl(201, 11%, 66%);
+    font-size: 16px;
+    max-width: 650px;
+    padding: 20px;
+
+}
+.h3-detail{
+    text-align: center;
+    color: hsl(201, 11%, 66%);
+    font-size: 14px;
+    max-width: 350px;
+    padding: 10px;
+
+}
+.h3m-detail{
+    text-align: left;
+    color: hsl(201, 11%, 66%);
+    font-size: 16px;
+    max-width: 350px;
+    padding: 10px 10px 10px 0;
+
+}
+
+
+.buttons button:first-child{
+    background-color: hsl(171, 66%, 44%);
+    border-bottom: 3.5px solid hsl(171, 66%, 35%);
+    box-shadow: 0 10px 20px hsla(171, 66%, 40%, 0.29);
+}
+.buttons button:nth-child(2){
+    background-color: hsl(233, 100%, 69%);
+    border-bottom: 3.5px solid hsl(233, 100%, 55%);
+    box-shadow: 0 10px 20px hsla(233, 100%, 69%, 0.29);
+}
+
+button{
+    font-size: 16px;
+    width: 185px;
+    padding: 13px 25px;
+    margin: 5px;
+    outline: none;
+    border: 0;
+    border-radius: 25px;
+    cursor: pointer;
+    color: white;
+    
+}
+.buttons{
+    padding: 30px 0px 90px 0px;
+}
+button:hover:first-child{
+    background-color: hsl(171, 66%, 40%);
+}
+button:active:first-child{
+    transform: translateY(3px);
+    border: none;
+}
+button:hover:nth-child(2){
+    background-color: hsl(233, 100%, 65%);
+}
+button:active:nth-child(2){
+    transform: translateY(3px);
+    border: none;
+}
+
+
+
+.services{
+    display: flex;
+    flex-direction: row;
+    margin: 60px 0 120px 0;
+}
+.monitor-img{
+    position: relative;
+    left: -30px;
+    padding-right: 70px;
+    max-width: 80%;
+    height: auto;
+}
+
+.sevices-detail{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.features{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 80px 0 80px 0;
+}
+
+.secound-services{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.secound-services-first-child{
+    display: flex;
+    justify-content: center;
+    margin: 100px;
+
+}
+.icon-pack{
+    text-align: center;
+}
+
+.icons{
+    height: 35px;
+    
+}
+
+.secound-services-secound-child img{
+    padding: 50px;
+}
+
+
+footer{
+    background-color: hsl(201, 11%, 96%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.footer-logo{
+    height: 50px;
+    margin: 40px;
+}
+
+.links{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    row-gap: 16px;
+    column-gap: 80px;
+    margin: 20px 240px 20px 240px;
+    color: hsl(210, 10%, 33%);
+}
+.links a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.social-media-logo{
+    height: 25px;
+    margin: 10px;
+}
+.social-media-logos{
+    margin: 60px;
+
+}
+
+@media screen and (max-width: 1024px){
+    
+    .head{
+        display: block;
+        margin: auto;
+        text-align: center;
+    }
+    .logo{
+        margin-top: 160px;
+        width: 150px;
+    }
+
+    h2{
+        margin-top: 70px;
+    }
+    .h1-detail{
+        display: block;
+        margin: auto;
+    }
+    .h2-detail{
+        display: block;
+        margin: auto;
+    }
+    .services{
+        display: block;
+    }
+    .monitor-img{
+        position: static;
+        display: block;
+        padding: 0;
+        margin: auto;
+    }
+    .h3m{
+        margin: auto;
+    }
+    .h3m-detail{
+        margin: auto;
+        text-align: center;
+    }
+    .image-devices{
+        padding-top: 30px;
+    }
+    .secound-services-first-child{
+        display: block;
+        margin-top: 30px;
+    }
+    .icon-pack{
+        display: block;
+    }
+    .icons{
+        display: block;
+        margin: 60px auto 20px auto;
+        
+    }
+    .secound-services-secound-child{
+        display: block;
+    }
+    .companies{
+        display: block;
+        margin: 10px;
+    }
+    .buttons button{
+        display: block;
+        margin: 0 auto 20px auto;
+        width: 80%;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        border-radius: 30px;
+        
+    }
+
+    footer{
+        display: block;
+        
+    }
+
+    .links{
+        display: block;
+        margin: auto;
+    }
+    .footer-logo{
+        display: block;
+        margin: 20px auto 20px auto;
+        padding-top: 50px;
+        height: 100px;
+    }
+    .footer-links{
+        
+        display: block;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .social-media-logos{
+        text-align: center;
+        margin: auto;
+        padding: 40px;
+        
+    }
+    .social-media-icon{
+        padding: 10px;
+    }
+}
